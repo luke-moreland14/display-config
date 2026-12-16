@@ -1,8 +1,19 @@
 {
-  "refresh_min": 20,
+  "title": "FAMILY TRACKER",
+  "refresh_min": 60,
   "note": "Merry Christmas Grandma!",
   "people": [
-    { "name": "Luke", "city": "Orlando, FL", "lat": 28.5383, "lon": -81.3792 },
-    { "name": "Ava", "city": "Atlanta, GA", "lat": 30.2672, "lon": -97.7431 }
+    {
+      "name": "Luke",
+      "city": "Orlando, FL",
+      "lat": 28.5383,
+      "lon": -81.3792
+    },
+    {
+      "name": "Ava",
+      "city": "Jekyll Island, GA",
+      "lat": 31.0735,
+      "lon": -81.4114
+    }
   ]
 }
