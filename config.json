@@ -1,7 +1,9 @@
 {
-  "title": "FAMILY TRACKER",
   "refresh_min": 60,
-  "note": "Merry Christmas Grandma!",
+  "home": {
+    "lat": 30.5171,
+    "lon": -86.4827
+  },
   "people": [
     {
       "name": "Luke",
