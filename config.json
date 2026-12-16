@@ -1,8 +1,9 @@
 {
   "refresh_min": 60,
   "home": {
-    "lat": 30.5171,
-    "lon": -86.4827
+    "city": "Destin, FL",
+    "lat": 30.48,
+    "lon": -86.43
   },
   "people": [
     {
