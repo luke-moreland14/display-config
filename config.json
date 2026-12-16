@@ -1,0 +1,8 @@
+{
+  "refresh_min": 20,
+  "note": "Merry Christmas Grandma!",
+  "people": [
+    { "name": "Luke", "city": "Orlando, FL", "lat": 28.5383, "lon": -81.3792 },
+    { "name": "Ava", "city": "Atlanta, GA", "lat": 30.2672, "lon": -97.7431 }
+  ]
+}
