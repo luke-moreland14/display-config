@@ -1,5 +1,6 @@
 {
   "refresh_min": 60,
+  "light_off_hour": 22,
   "home": {
     "city": "Destin, FL",
     "lat": 30.48,
